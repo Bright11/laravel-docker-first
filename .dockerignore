@@ -1,0 +1,49 @@
+# Node / frontend
+node_modules
+npm-debug.log
+yarn.lock
+pnpm-lock.yaml
+vite.config.js
+.vite
+
+# Laravel vendor (let Docker build handle vendor installation)
+vendor/
+
+# Environment files
+.env
+.env.*
+!.env.example   # allow example to stay
+
+# Storage & caches
+storage/*
+!storage/app
+!storage/framework
+!storage/framework/cache
+!storage/logs
+bootstrap/cache/*
+!bootstrap/cache/.gitignore
+
+# Local dev files
+.DS_Store
+.idea
+.vscode
+*.swp
+
+# Logs
+*.log
+storage/logs/*.log
+
+# Composer stuff
+composer.lock
+
+# Git
+.git
+.gitignore
+
+# Docker
+docker-compose.override.yml
+
+# Other unnecessary files
+tests
+phpunit.xml
+coverage

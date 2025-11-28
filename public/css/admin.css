@@ -1,0 +1,76 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.admin-navbar{
+    background-color: black;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.admin-navbar ul{
+    list-style: none;
+    display: flex;
+    align-items: center;
+}
+.admin-navbar ul li{
+    margin: 0.5px;
+}
+.admin-navbar ul li a{
+    color: white;
+    text-decoration: none;
+    padding: 10px;
+}
+.admin-navbar h2{
+    color: white;
+    padding: 10px;
+}
+.adminpagesettings{
+    display: flex;
+}
+.adminsidebar{
+    width: 200px;
+    height: 100vh;
+    background-color: #f0f0f0;
+}
+.admincontent{
+    /* display: flex;
+    justify-content: center; */
+    width: calc(100% - 200px);
+    padding: 20px 32px;
+}
+.adminform{
+    display: flex;
+    flex-direction: column;
+    width: 50%;
+    justify-content: center;
+    margin: 0px auto;
+}
+.adminform div{
+    margin-bottom: 15px;
+    width: 100%;
+}
+
+
+.adminform label{
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+.adminform input, .adminform select, .adminform textarea{
+    padding: 8px;
+    border:0.5px solid #ccc;
+    border-radius: 5px;
+    width: 100%;
+    outline: none;
+}
+
+.adminform div button{
+    padding: 10px;
+    background-color: black;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
